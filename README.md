@@ -59,7 +59,7 @@ $ python3 diskscan.py --config demo-config.json --home /tmp/dev-disk-scan-demo/h
     --roots /tmp/dev-disk-scan-demo/home --min-mb 0.05 --top 8
 Dev Disk Scan 0.1.0 (read-only, nothing was changed)
 Roots: ~   min item size: 0.05 MB
-Free space: 40.47 GB of 494.38 GB  (GB = 10^9 bytes, sizes are on-disk)
+Free space: 112.30 GB of 500.00 GB  (GB = 10^9 bytes, sizes are on-disk)
 
 CATEGORY                 ITEMS       SIZE  AGE (days)  RISK
 node_modules                 2     1.0 MB       10-10  SAFE-REGENERABLE
